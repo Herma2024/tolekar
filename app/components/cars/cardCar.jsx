@@ -55,10 +55,10 @@ function CardCar() {
 
         <div
           className="flex items-center gap-2 mt-4 sm:mt-0 cursor-pointer px-4 py-2"
-          onClick={() => setShowAll(!showAll)} // toggle
+          onClick={() => setShowAll(!showAll)} 
         >
           <p className="font-bold text-lg hover:underline">
-            {showAll ? 'View less' : 'View all'} {/* texte dynamique */}
+            {showAll ? 'View less' : 'View all'} 
           </p>
           <ArrowRight className="w-6 h-6" />
         </div>
