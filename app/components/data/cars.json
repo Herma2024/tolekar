@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "brand": "Mercedes",
+    "model": "Sedan",
+    "pricePerDay": "25",
+    "image": "/mercedes_sedan.svg"
+  },
+  {
+    "id": 2,
+    "brand": "Mercedes",
+    "model": "Sport",
+    "pricePerDay": "50",
+   "image": "/mercedes_sport.svg"
+  },
+  {
+    "id": 3,
+    "brand": "Mercedes",
+    "model": "Sedan",
+    "pricePerDay": "45",
+   "image": "/maybach_sedan.svg"
+  },
+  {
+    "id": 4,
+    "brand": "Porche",
+    "model": "SUV",
+    "pricePerDay": "40",
+    "image": "/imageCars/porche_SUV.svg"
+  },
+  {
+    "id": 5,
+    "brand": "Toyota",
+    "model": "Sedan",
+    "pricePerDay": "35",
+    "image": "/imageCars/toyota_sedan.svg"
+  },
+  {
+    "id": 6,
+    "brand": "Porche",
+    "model": "SUV",
+    "pricePerDay": "50",
+    "image": "/imageCars/porche_SUV.svg"
+  }
+]
